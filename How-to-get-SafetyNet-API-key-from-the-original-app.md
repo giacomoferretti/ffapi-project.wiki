@@ -46,6 +46,6 @@ https://www.googleapis.com/androidcheck/v1/attestations/attest?alt=PROTO&key=THI
 
 <details><summary>Key location for every version</summary>
 <p>
-McDonald's v2.2.2: `com.rha`
+McDonald's v2.2.2: <code>com.rha</code>
 </p>
 </details>
