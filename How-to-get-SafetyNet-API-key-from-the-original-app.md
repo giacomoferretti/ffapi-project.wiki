@@ -1,5 +1,3 @@
-# How to get SafetyNet API key from the original app
-
 ## First method: using a proxy like Burp Suite, Fiddler or Charles
 
 ### Requirements
